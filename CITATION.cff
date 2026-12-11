@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Glaslicht in your work, please cite it as below."
+title: Glaslicht
+type: software
+authors:
+  - family-names: Laaber
+    given-names: Benjamin
+version: "2.0"
+license: MIT
+repository-code: "https://github.com/randomguyfromarandomplace/Glaslicht"
